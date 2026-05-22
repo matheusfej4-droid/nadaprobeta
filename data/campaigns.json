@@ -1,0 +1,34 @@
+[
+  {
+    "name": "teste",
+    "source": "facebook",
+    "safePage": "https://app.pinkrabbit.me/planos",
+    "offerPage": "https://app.duttyfy.com.br/login",
+    "rotation": [],
+    "countries": [
+      "BR"
+    ],
+    "blockCountries": [],
+    "device": "all",
+    "os": "all",
+    "browser": "all",
+    "language": [],
+    "blockVpn": true,
+    "blockDC": true,
+    "blockBots": true,
+    "blockSpy": true,
+    "referrerSpoof": false,
+    "clickLimit": 0,
+    "blacklistIP": [],
+    "blacklistISP": [],
+    "id": "b2cae637af9a",
+    "token": "73415df4d1d6adde",
+    "utmKey": "br_65d7d9d4f1",
+    "status": "active",
+    "clicks": 1,
+    "real": 0,
+    "bots": 1,
+    "vpn": 0,
+    "createdAt": "2026-05-21T23:21:11.009Z"
+  }
+]

@@ -1,0 +1,7 @@
+◇ injected env (2) from .env // tip: ⌘ enable debugging { debug: true }
+
+  BLACKRABBIT Cloaker v2.0
+  Dashboard: http://localhost:3000
+  Cloaking:  http://localhost:3000/c/{token}
+  Storage:   Upstash Redis
+

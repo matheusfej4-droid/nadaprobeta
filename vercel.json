@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/index.js", "use": "@vercel/node" },
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "blackrabbit-logo.jpeg", "use": "@vercel/static" }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/api/index.js" },
+    { "src": "/c/(.*)", "dest": "/api/index.js" },
+    { "src": "/blackrabbit-logo.jpeg", "dest": "/blackrabbit-logo.jpeg" },
+    { "src": "/", "dest": "/index.html" }
+  ]
+}
